@@ -1,0 +1,4 @@
+.card { border-radius: 12px; }
+body { background: #f8fafc; }
+.navbar-brand { font-weight: 700; }
+.card-img-top { height: 300px; object-fit: cover; border-top-left-radius: 12px; border-top-right-radius: 12px; }
